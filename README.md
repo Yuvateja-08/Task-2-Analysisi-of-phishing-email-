@@ -1,0 +1,3 @@
+An .eml file containing an email with the subject “Real Stories. Real Success. was analyzed using techniques similar to Email Analyzer and EML Analyzer tools. The email originated from admissions@auamed.org and was sent via Salesforce Marketing Cloud (ExactTarget).
+Authentication checks (SPF, DKIM, DMARC) passed successfully, indicating the message came from a legitimate source. The body content was promotional in nature, advertising a webinar event for prospective medical students. Multiple links were present, most of which were marketing and tracking links.
+No malware, malicious attachments, or phishing content were detected. However, because the message was unsolicited, it can be classified as low-risk spam or marketing content rather than a direct phishing attack.
